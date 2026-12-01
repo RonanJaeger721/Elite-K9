@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-12-01T19:20:28.789Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1": 1,
+      "title": "Elite K9 Solutions Zimbabwe | Dog Training Harare"
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "h1": 1,
+      "title": "Our Approach to Canine Training | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Training &amp; Canine Services Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/training",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Training Programmes Zimbabwe | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/gallery",
+      "status": 200,
+      "h1": 1,
+      "title": "Canine Training Photography Gallery | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/faqs",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Training Questions &amp; Answers | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "h1": 1,
+      "title": "Contact &amp; Consultation Enquiries Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/obedience-training",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Obedience Training Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/puppy-potty-training",
+      "status": 200,
+      "h1": 1,
+      "title": "Puppy &amp; Potty Training Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/scent-detection",
+      "status": 200,
+      "h1": 1,
+      "title": "Scent Detection Training Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/behaviour-refinement",
+      "status": 200,
+      "h1": 1,
+      "title": "Canine Behaviour Refinement Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/aggression-management",
+      "status": 200,
+      "h1": 1,
+      "title": "Aggression &amp; Behaviour Management Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/handler-training",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Handler Training Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/trainer-training",
+      "status": 200,
+      "h1": 1,
+      "title": "Professional Dog Trainer Training Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/grooming",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Grooming Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/kennel-management",
+      "status": 200,
+      "h1": 1,
+      "title": "Kennel Management Harare | Elite K9 Zimbabwe"
+    },
+    {
+      "route": "/services/dog-sales",
+      "status": 200,
+      "h1": 1,
+      "title": "Dog Sales &amp; Enquiries Harare | Elite K9 Zimbabwe"
+    }
+  ],
+  "internalDestinations": 35,
+  "imageFiles": 9,
+  "broken": [],
+  "notFoundStatus": 404,
+  "pass": true
+}
