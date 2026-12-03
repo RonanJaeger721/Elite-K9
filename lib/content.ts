@@ -1,7 +1,26 @@
 export const company={name:'Elite K9 Solutions Zimbabwe',telephone:'07744478695',whatsapp:'0774478695',wa:'https://wa.me/263774478695',address:'108 Logan Park, Hertifield, Harare, Zimbabwe.',facebook:process.env.NEXT_PUBLIC_FACEBOOK_URL||'',origin:process.env.NEXT_PUBLIC_SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`:'')};
 export const groups=['Training & Behaviour','Specialist Canine Training','Professional Development','Canine Care & Sales'];
+export const basicObedience={
+name:'Basic Obedience Training',
+price:'US$250',
+description:'At Elite K9 Solutions Zimbabwe, our Basic Obedience Training programme is designed to develop disciplined, responsive and well-mannered dogs.',
+coverage:'Training covers essential commands such as Sit, Stay, Come, Down, Heel, Leave It and No. It also includes leash control, socialisation, impulse control and proper handler-dog interaction.',
+goal:'Our goal is to help you develop a dog that listens, responds to instructions and behaves appropriately at home and in public.',
+tagline:'Excellence in Every Paw.',
+skills:[
+{name:'Sit Command',description:'Teaching the dog to sit when instructed.'},
+{name:'Stay Command',description:'Teaching the dog to remain in one position until released.'},
+{name:'Come Command (Recall)',description:'Teaching the dog to return to the handler when called.'},
+{name:'Down Command',description:'Teaching the dog to lie down on command.'},
+{name:'Heel Command',description:'Teaching the dog to walk beside the handler without pulling.'},
+{name:'Leave It',description:'Teaching the dog to avoid unwanted objects, food or distractions.'},
+{name:'No Command',description:'Teaching the dog to respond appropriately to correction.'},
+{name:'Leash Training',description:'Developing proper walking habits and control while on a leash.'},
+{name:'Socialisation',description:'Teaching the dog to behave appropriately around people, other dogs and different environments.'},
+{name:'Impulse Control',description:'Teaching the dog patience, self-control and calm behaviour.'}
+]};
 export const services=[
-{slug:'obedience-training',name:'Dog Obedience Training',group:0,image:9313625,short:'A shared language. A more connected everyday.',description:'Training focused on everyday commands, consistent routines and improved communication between dogs and handlers.',focus:['Foundational cues and everyday manners','Lead handling and attention','Consistency between home and training']},
+{slug:'obedience-training',name:basicObedience.name,group:0,image:9313625,short:'A shared language. A more connected everyday.',description:basicObedience.description,focus:['Sit, Stay, Come, Down and Heel','Leave It, No and leash control','Socialisation, impulse control and handler-dog interaction']},
 {slug:'puppy-potty-training',name:'Puppy & Potty Training',group:0,image:24409111,short:'Small steps. Strong foundations.',description:'Early training focused on household routines, appropriate behaviour and foundational obedience.',focus:['Household and toilet routines','Age-appropriate learning','Confidence and owner guidance']},
 {slug:'scent-detection',name:'Scent Detection Training',group:1,image:4148998,short:'Channel instinct into purposeful work.',description:'Specialist enquiries for scent-work development and detection training. Discuss your intended application and the dog’s suitability with the team.',focus:['Scent-work foundations','Focused search behaviours','Dog and handler suitability']},
 {slug:'behaviour-refinement',name:'Canine Behaviour Refinement',group:0,image:13918163,short:'Understanding comes before progress.',description:'Guidance around behavioural challenges, control and responsible handling, with an enquiry centred on your dog’s everyday environment.',focus:['Understanding routines and triggers','Communication and handling','Practical goals for daily life']},
@@ -14,13 +33,14 @@ export const services=[
 ];
 export const programmes=[
 {name:'Puppy Foundations',service:1,audience:'New puppy owners',focus:'Household routines, toilet habits, early cues and gentle introductions to learning.',benefit:'Build a consistent starting point for life together.'},
-{name:'Everyday Obedience',service:0,audience:'Owners seeking better everyday communication',focus:'Attention, everyday commands, lead routines and consistency.',benefit:'Develop practical habits you can keep using at home.'},
+{name:basicObedience.name,service:0,audience:'Owners seeking better everyday communication',focus:basicObedience.coverage,benefit:basicObedience.goal},
 {name:'Behaviour Development',service:3,audience:'Owners navigating unwanted or concerning behaviour',focus:'Understanding behaviour history, routines and responsible handling.',benefit:'Identify suitable goals and assessment needs for your dog.'},
 {name:'Specialist Working Dogs',service:2,audience:'People exploring scent work or working-dog development',focus:'Purposeful canine work, scent development and dog–handler suitability.',benefit:'Discuss an appropriate pathway for your intended application.'},
 {name:'Handler Training',service:5,audience:'Owners and people responsible for working dogs',focus:'Clear communication, observation, control and handling practices.',benefit:'Develop a more considered working relationship.'},
 {name:'Professional Development',service:6,audience:'Aspiring trainers and kennel managers',focus:'Training principles, handling development and responsible canine management.',benefit:'Explore current learning opportunities with the team.'}
 ];
 export const faqs=[
+['What does Basic Obedience Training cost and include?',`Basic Obedience Training costs ${basicObedience.price}. It covers Sit, Stay, Come, Down, Heel, Leave It and No, plus leash training, socialisation, impulse control and proper handler-dog interaction. Contact the team to discuss suitability and arrangements.`],
 ['At what age should I start training my puppy?','You can begin with gentle, age-appropriate routines early on. Share your puppy’s age and vaccination status with the team to discuss suitable sessions and environments.'],
 ['Can an older dog still learn obedience?','Adult dogs can learn new habits. The approach depends on the individual dog, previous learning and your goals. Ask about an appropriate starting point.'],
 ['Do you offer training for aggressive dogs?','You can enquire about an individual assessment for aggression or concerning behaviour. Describe the behaviour before bringing your dog in, so safe arrangements can be discussed. No guaranteed correction is promised.'],

@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import {basicObedience,enquiry} from '@/lib/content';
+
+export function ObedienceDetails(){return <section className="obedience-details" aria-labelledby="obedience-includes"><div className="wrap obedience-layout"><div className="obedience-summary"><span className="eyebrow">BASIC OBEDIENCE TRAINING</span><h2 id="obedience-includes">The foundations of<br/>a well-mannered dog.</h2><p>{basicObedience.coverage}</p><p>{basicObedience.goal}</p><Link className="button dark" href={enquiry(basicObedience.name)}>Enquire about Basic Obedience</Link><p className="obedience-tagline">{basicObedience.tagline}</p></div><div><h3 className="obedience-list-heading">What training covers</h3><dl className="obedience-skills">{basicObedience.skills.map(skill=><div key={skill.name}><dt>{skill.name}</dt><dd>{skill.description}</dd></div>)}</dl></div></div></section>}

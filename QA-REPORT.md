@@ -51,3 +51,9 @@ All other service detail routes were opened and checked for headings and overflo
 GitHub destination: https://github.com/RonanJaeger721/Elite-K9
 
 Deployment result and final live verification are recorded in the delivery notes after release.
+
+## Basic Obedience content update — 3 December 2026
+
+Client-supplied Basic Obedience Training name, US$250 price, programme description, ten training areas and tagline added. Homepage/service cards, programme selector, training showcase, FAQ and WhatsApp enquiry message use the same programme data. Existing obedience service URL retained. Legacy Dog Obedience Training and Everyday Obedience enquiry links resolve to the new programme selection.
+
+Lint, TypeScript and production build passed. Browser confirmed all ten training areas, the displayed price, preselected enquiry service and an encoded WhatsApp message including “Programme price: US$250” addressed to 263774478695. No message was sent. Layout inspection found no horizontal overflow at the small widths reported by the browser (320 and 391px); wider viewport overrides were inconsistent, so no new wide-screen visual certification is claimed. Training selector and command-list composition were inspected at the browser’s default viewport. No captured runtime errors.
